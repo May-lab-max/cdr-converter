@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-01T05:09 UTC",
-  "usdcad_spot": 1.4265,
+  "generated_at": "2026-12-01T09:21 UTC",
+  "usdcad_spot": 1.42568,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -1083,7 +1083,7 @@ window.__RATES__ = {
       "aliases": [
         "TECK.B"
       ],
-      "cad_price": 78.22,
+      "cad_price": 78.32,
       "us_price": 54.72,
       "k": 1.427891,
       "k_method": "intraday",
