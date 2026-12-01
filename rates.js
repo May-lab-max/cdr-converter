@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-01T09:21 UTC",
-  "usdcad_spot": 1.42568,
+  "generated_at": "2026-12-01T09:55 UTC",
+  "usdcad_spot": 1.42567,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -873,7 +873,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 196.02,
       "us_price": 136.86,
-      "k": 1.42786,
+      "k": 1.427856,
       "k_method": "intraday",
       "k_minutes": 384,
       "k_band_bp": 7.2,
@@ -985,7 +985,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 94.24,
       "us_price": 65.74,
-      "k": 1.427833,
+      "k": 1.427832,
       "k_method": "intraday",
       "k_minutes": 380,
       "k_band_bp": 6.1,
@@ -1016,7 +1016,7 @@ window.__RATES__ = {
       "k": 1.4278,
       "k_method": "intraday",
       "k_minutes": 385,
-      "k_band_bp": 6.3,
+      "k_band_bp": 6.2,
       "price_date": "2026-11-30"
     },
     "MFC.TO": {
@@ -1041,7 +1041,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 101.47,
       "us_price": 70.93,
-      "k": 1.427804,
+      "k": 1.427807,
       "k_method": "intraday",
       "k_minutes": 239,
       "k_band_bp": 6.8,
@@ -1055,7 +1055,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 133.45,
       "us_price": 93.18,
-      "k": 1.427814,
+      "k": 1.4278,
       "k_method": "intraday",
       "k_minutes": 364,
       "k_band_bp": 6.8,
@@ -1141,10 +1141,10 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 59.77,
       "us_price": 41.76,
-      "k": 1.427683,
+      "k": 1.427685,
       "k_method": "intraday",
       "k_minutes": 384,
-      "k_band_bp": 6.4,
+      "k_band_bp": 6.5,
       "price_date": "2026-11-30"
     },
     "BAM.TO": {
