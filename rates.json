@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:58 UTC",
-  "usdcad_spot": 1.42454,
+  "generated_at": "2026-12-02T12:42 UTC",
+  "usdcad_spot": 1.42554,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -398,7 +398,7 @@
         "JNJ.NE"
       ],
       "cad_price": 33.8,
-      "us_price": 266.02,
+      "us_price": 265.81,
       "k": 0.127135,
       "k_method": "intraday",
       "k_minutes": 20,
