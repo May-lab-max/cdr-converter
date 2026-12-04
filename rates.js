@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-03T20:59 UTC",
-  "usdcad_spot": 1.42708,
+  "generated_at": "2026-12-04T10:39 UTC",
+  "usdcad_spot": 1.42824,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -10,9 +10,9 @@ window.__RATES__ = {
       "aliases": [
         "AAPL.NE"
       ],
-      "cad_price": 48.53,
-      "us_price": 346.675,
-      "k": 0.14,
+      "cad_price": 48.57,
+      "us_price": 346.85,
+      "k": 0.140001,
       "k_method": "intraday",
       "k_minutes": 120,
       "k_band_bp": 4.6,
@@ -43,8 +43,8 @@ window.__RATES__ = {
         "ABNB.NE"
       ],
       "cad_price": 29.99,
-      "us_price": 182.14,
-      "k": 0.164654,
+      "us_price": 182.18,
+      "k": 0.164617,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -58,12 +58,12 @@ window.__RATES__ = {
       "aliases": [
         "ADBE.NE"
       ],
-      "cad_price": 8.26,
+      "cad_price": 8.27,
       "us_price": 217.81,
-      "k": 0.037944,
+      "k": 0.037945,
       "k_method": "intraday",
-      "k_minutes": 75,
-      "k_band_bp": 12.0,
+      "k_minutes": 76,
+      "k_band_bp": 11.9,
       "price_date": "2026-12-03"
     },
     "AMD.TO": {
@@ -74,12 +74,12 @@ window.__RATES__ = {
       "aliases": [
         "AMD.NE"
       ],
-      "cad_price": 12.62,
+      "cad_price": 12.6,
       "us_price": 490.43,
       "k": 0.025708,
       "k_method": "intraday",
       "k_minutes": 320,
-      "k_band_bp": 11.2,
+      "k_band_bp": 11.1,
       "price_date": "2026-12-03"
     },
     "AMAT.TO": {
@@ -90,12 +90,12 @@ window.__RATES__ = {
       "aliases": [
         "AMAT.NE"
       ],
-      "cad_price": 37.93,
-      "us_price": 343.965,
-      "k": 0.11031,
+      "cad_price": 37.96,
+      "us_price": 344.08,
+      "k": 0.110315,
       "k_method": "intraday",
-      "k_minutes": 55,
-      "k_band_bp": 13.1,
+      "k_minutes": 56,
+      "k_band_bp": 13.0,
       "price_date": "2026-12-03"
     },
     "AMZN.TO": {
@@ -106,12 +106,12 @@ window.__RATES__ = {
       "aliases": [
         "AMZN.NE"
       ],
-      "cad_price": 29.37,
-      "us_price": 258.8,
+      "cad_price": 29.4,
+      "us_price": 258.78,
       "k": 0.11353,
       "k_method": "intraday",
       "k_minutes": 249,
-      "k_band_bp": 5.7,
+      "k_band_bp": 5.8,
       "price_date": "2026-12-03"
     },
     "AVGO.TO": {
@@ -122,8 +122,8 @@ window.__RATES__ = {
       "aliases": [
         "AVGO.NE"
       ],
-      "cad_price": 13.02,
-      "us_price": 343.905,
+      "cad_price": 13.05,
+      "us_price": 344.08,
       "k": 0.03788,
       "k_method": "intraday",
       "k_minutes": 290,
@@ -154,11 +154,11 @@ window.__RATES__ = {
       "aliases": [
         "BA.NE"
       ],
-      "cad_price": 28.5,
-      "us_price": 173.47,
+      "cad_price": 28.56,
+      "us_price": 173.57,
       "k": 0.164496,
       "k_method": "intraday",
-      "k_minutes": 80,
+      "k_minutes": 81,
       "k_band_bp": 8.0,
       "price_date": "2026-12-03"
     },
@@ -172,11 +172,11 @@ window.__RATES__ = {
         "BRK.B",
         "BRK.NE"
       ],
-      "cad_price": 41.38,
-      "us_price": 574.72,
+      "cad_price": 41.35,
+      "us_price": 574.46,
       "k": 0.071989,
       "k_method": "intraday",
-      "k_minutes": 108,
+      "k_minutes": 109,
       "k_band_bp": 4.4,
       "price_date": "2026-12-03"
     },
@@ -188,9 +188,9 @@ window.__RATES__ = {
       "aliases": [
         "COIN.NE"
       ],
-      "cad_price": 5.84,
-      "us_price": 97.355,
-      "k": 0.060036,
+      "cad_price": 5.85,
+      "us_price": 97.38,
+      "k": 0.060037,
       "k_method": "intraday",
       "k_minutes": 210,
       "k_band_bp": 20.2,
@@ -205,11 +205,11 @@ window.__RATES__ = {
         "COST.NE"
       ],
       "cad_price": 48.48,
-      "us_price": 1095.49,
+      "us_price": 1095.26,
       "k": 0.044268,
       "k_method": "intraday",
-      "k_minutes": 80,
-      "k_band_bp": 6.0,
+      "k_minutes": 81,
+      "k_band_bp": 5.9,
       "price_date": "2026-12-03"
     },
     "CRM.TO": {
@@ -220,9 +220,9 @@ window.__RATES__ = {
       "aliases": [
         "CRM.NE"
       ],
-      "cad_price": 13.76,
-      "us_price": 182.29,
-      "k": 0.075558,
+      "cad_price": 13.82,
+      "us_price": 182.88,
+      "k": 0.075557,
       "k_method": "intraday",
       "k_minutes": 224,
       "k_band_bp": 12.2,
@@ -237,7 +237,7 @@ window.__RATES__ = {
         "CSCO.NE"
       ],
       "cad_price": 51.91,
-      "us_price": 109.05,
+      "us_price": 109.06,
       "k": 0.475853,
       "k_method": "intraday",
       "k_minutes": 81,
@@ -284,12 +284,12 @@ window.__RATES__ = {
       "aliases": [
         "GE.NE"
       ],
-      "cad_price": 43.88,
-      "us_price": 339.545,
-      "k": 0.129172,
+      "cad_price": 43.86,
+      "us_price": 339.54,
+      "k": 0.129176,
       "k_method": "intraday",
-      "k_minutes": 32,
-      "k_band_bp": 5.3,
+      "k_minutes": 33,
+      "k_band_bp": 5.2,
       "price_date": "2026-12-03"
     },
     "GOOG.TO": {
@@ -301,8 +301,8 @@ window.__RATES__ = {
         "GOOGL",
         "GOOG.NE"
       ],
-      "cad_price": 45.59,
-      "us_price": 287.72,
+      "cad_price": 45.6,
+      "us_price": 287.74,
       "k": 0.158485,
       "k_method": "intraday",
       "k_minutes": 291,
@@ -318,7 +318,7 @@ window.__RATES__ = {
         "GS.NE"
       ],
       "cad_price": 39.86,
-      "us_price": 843.85,
+      "us_price": 842.57,
       "k": 0.047318,
       "k_method": "intraday",
       "k_minutes": 35,
@@ -350,8 +350,8 @@ window.__RATES__ = {
         "HON.NE"
       ],
       "cad_price": 13.3,
-      "us_price": 237.2,
-      "k": 0.056071,
+      "us_price": 237.32,
+      "k": 0.056042,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -365,11 +365,11 @@ window.__RATES__ = {
       "aliases": [
         "IBM.NE"
       ],
-      "cad_price": 40.28,
-      "us_price": 275.02,
+      "cad_price": 40.25,
+      "us_price": 274.67,
       "k": 0.146392,
       "k_method": "intraday",
-      "k_minutes": 212,
+      "k_minutes": 213,
       "k_band_bp": 10.3,
       "price_date": "2026-12-03"
     },
@@ -381,7 +381,7 @@ window.__RATES__ = {
       "aliases": [
         "INTC.NE"
       ],
-      "cad_price": 35.24,
+      "cad_price": 35.26,
       "us_price": 63.06,
       "k": 0.558641,
       "k_method": "intraday",
@@ -398,7 +398,7 @@ window.__RATES__ = {
         "JNJ.NE"
       ],
       "cad_price": 33.58,
-      "us_price": 264.23,
+      "us_price": 264.38,
       "k": 0.127145,
       "k_method": "intraday",
       "k_minutes": 23,
@@ -414,11 +414,11 @@ window.__RATES__ = {
         "JPM.NE"
       ],
       "cad_price": 40.64,
-      "us_price": 321.16,
-      "k": 0.126574,
+      "us_price": 320.91,
+      "k": 0.126575,
       "k_method": "intraday",
-      "k_minutes": 45,
-      "k_band_bp": 4.8,
+      "k_minutes": 46,
+      "k_band_bp": 4.7,
       "price_date": "2026-12-03"
     },
     "LLY.TO": {
@@ -430,10 +430,10 @@ window.__RATES__ = {
         "LLY.NE"
       ],
       "cad_price": 49.46,
-      "us_price": 1391.16,
-      "k": 0.03555,
+      "us_price": 1390.95,
+      "k": 0.035551,
       "k_method": "intraday",
-      "k_minutes": 54,
+      "k_minutes": 55,
       "k_band_bp": 6.8,
       "price_date": "2026-12-03"
     },
@@ -446,11 +446,11 @@ window.__RATES__ = {
         "MA.NE"
       ],
       "cad_price": 39.96,
-      "us_price": 666.7,
-      "k": 0.059947,
+      "us_price": 666.83,
+      "k": 0.059945,
       "k_method": "intraday",
       "k_minutes": 25,
-      "k_band_bp": 5.3,
+      "k_band_bp": 5.6,
       "price_date": "2026-12-03"
     },
     "MCD.TO": {
@@ -461,12 +461,12 @@ window.__RATES__ = {
       "aliases": [
         "MCD.NE"
       ],
-      "cad_price": 23.41,
-      "us_price": 281.03,
-      "k": 0.083476,
+      "cad_price": 23.46,
+      "us_price": 281.0,
+      "k": 0.083477,
       "k_method": "intraday",
-      "k_minutes": 49,
-      "k_band_bp": 5.1,
+      "k_minutes": 50,
+      "k_band_bp": 5.0,
       "price_date": "2026-12-03"
     },
     "META.TO": {
@@ -477,9 +477,9 @@ window.__RATES__ = {
       "aliases": [
         "META.NE"
       ],
-      "cad_price": 33.11,
-      "us_price": 627.3,
-      "k": 0.052765,
+      "cad_price": 33.1,
+      "us_price": 627.51,
+      "k": 0.052764,
       "k_method": "intraday",
       "k_minutes": 198,
       "k_band_bp": 5.9,
@@ -494,8 +494,8 @@ window.__RATES__ = {
         "MRK.NE"
       ],
       "cad_price": 31.62,
-      "us_price": 142.88,
-      "k": 0.221305,
+      "us_price": 142.75,
+      "k": 0.221506,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -510,7 +510,7 @@ window.__RATES__ = {
         "MSFT.NE"
       ],
       "cad_price": 32.49,
-      "us_price": 467.16,
+      "us_price": 467.11,
       "k": 0.069531,
       "k_method": "intraday",
       "k_minutes": 263,
@@ -525,8 +525,8 @@ window.__RATES__ = {
       "aliases": [
         "MU.NE"
       ],
-      "cad_price": 33.37,
-      "us_price": 764.83,
+      "cad_price": 33.26,
+      "us_price": 761.1,
       "k": 0.043674,
       "k_method": "intraday",
       "k_minutes": 372,
@@ -542,8 +542,8 @@ window.__RATES__ = {
         "NFLX.NE"
       ],
       "cad_price": 22.26,
-      "us_price": 59.745,
-      "k": 0.372424,
+      "us_price": 59.78,
+      "k": 0.372428,
       "k_method": "intraday",
       "k_minutes": 181,
       "k_band_bp": 5.7,
@@ -557,11 +557,11 @@ window.__RATES__ = {
       "aliases": [
         "NKE.NE"
       ],
-      "cad_price": 6.42,
-      "us_price": 36.095,
-      "k": 0.177623,
+      "cad_price": 6.4,
+      "us_price": 36.07,
+      "k": 0.177622,
       "k_method": "intraday",
-      "k_minutes": 71,
+      "k_minutes": 72,
       "k_band_bp": 10.5,
       "price_date": "2026-12-03"
     },
@@ -573,12 +573,12 @@ window.__RATES__ = {
       "aliases": [
         "NVDA.NE"
       ],
-      "cad_price": 33.42,
-      "us_price": 150.72,
+      "cad_price": 33.4,
+      "us_price": 150.57,
       "k": 0.22188,
       "k_method": "intraday",
       "k_minutes": 383,
-      "k_band_bp": 5.5,
+      "k_band_bp": 5.4,
       "price_date": "2026-12-03"
     },
     "ORCL.NE": {
@@ -619,12 +619,12 @@ window.__RATES__ = {
       "aliases": [
         "PFE.NE"
       ],
-      "cad_price": 12.53,
-      "us_price": 28.3,
-      "k": 0.442794,
+      "cad_price": 12.54,
+      "us_price": 28.32,
+      "k": 0.442804,
       "k_method": "intraday",
-      "k_minutes": 69,
-      "k_band_bp": 7.0,
+      "k_minutes": 70,
+      "k_band_bp": 7.2,
       "price_date": "2026-12-03"
     },
     "PG.TO": {
@@ -636,8 +636,8 @@ window.__RATES__ = {
         "PG.NE"
       ],
       "cad_price": 28.69,
-      "us_price": 175.19,
-      "k": 0.163765,
+      "us_price": 175.15,
+      "k": 0.163802,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -651,8 +651,8 @@ window.__RATES__ = {
       "aliases": [
         "PLTR.NE"
       ],
-      "cad_price": 13.63,
-      "us_price": 181.82,
+      "cad_price": 13.61,
+      "us_price": 181.77,
       "k": 0.074949,
       "k_method": "intraday",
       "k_minutes": 107,
@@ -668,7 +668,7 @@ window.__RATES__ = {
         "PYPL.NE"
       ],
       "cad_price": 4.12,
-      "us_price": 58.035,
+      "us_price": 58.03,
       "k": 0.070801,
       "k_method": "intraday",
       "k_minutes": 41,
@@ -683,11 +683,11 @@ window.__RATES__ = {
       "aliases": [
         "QCOM.NE"
       ],
-      "cad_price": 21.79,
-      "us_price": 169.3001,
-      "k": 0.128754,
+      "cad_price": 21.78,
+      "us_price": 169.03,
+      "k": 0.128757,
       "k_method": "intraday",
-      "k_minutes": 39,
+      "k_minutes": 40,
       "k_band_bp": 10.2,
       "price_date": "2026-12-03"
     },
@@ -700,8 +700,8 @@ window.__RATES__ = {
         "SBUX.NE"
       ],
       "cad_price": 29.78,
-      "us_price": 109.32,
-      "k": 0.272411,
+      "us_price": 109.4,
+      "k": 0.272212,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -715,8 +715,8 @@ window.__RATES__ = {
       "aliases": [
         "SPCX.NE"
       ],
-      "cad_price": 22.99,
-      "us_price": 138.63,
+      "cad_price": 23.0,
+      "us_price": 138.74,
       "k": 0.165874,
       "k_method": "intraday",
       "k_minutes": 317,
@@ -732,10 +732,10 @@ window.__RATES__ = {
         "TSLA.NE"
       ],
       "cad_price": 36.59,
-      "us_price": 424.61,
+      "us_price": 424.76,
       "k": 0.086176,
       "k_method": "intraday",
-      "k_minutes": 254,
+      "k_minutes": 255,
       "k_band_bp": 5.7,
       "price_date": "2026-12-03"
     },
@@ -747,9 +747,9 @@ window.__RATES__ = {
       "aliases": [
         "TXN.NE"
       ],
-      "cad_price": 30.41,
-      "us_price": 294.765,
-      "k": 0.103167,
+      "cad_price": 30.51,
+      "us_price": 294.63,
+      "k": 0.103554,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -764,11 +764,11 @@ window.__RATES__ = {
         "UBER.NE"
       ],
       "cad_price": 9.5,
-      "us_price": 65.39,
-      "k": 0.145468,
+      "us_price": 65.34,
+      "k": 0.145467,
       "k_method": "intraday",
       "k_minutes": 124,
-      "k_band_bp": 10.1,
+      "k_band_bp": 9.9,
       "price_date": "2026-12-03"
     },
     "UNH.TO": {
@@ -779,12 +779,12 @@ window.__RATES__ = {
       "aliases": [
         "UNH.NE"
       ],
-      "cad_price": 16.5,
-      "us_price": 363.32,
-      "k": 0.045482,
+      "cad_price": 16.51,
+      "us_price": 362.97,
+      "k": 0.04548,
       "k_method": "intraday",
-      "k_minutes": 55,
-      "k_band_bp": 9.9,
+      "k_minutes": 56,
+      "k_band_bp": 10.1,
       "price_date": "2026-12-03"
     },
     "UPS.TO": {
@@ -826,8 +826,8 @@ window.__RATES__ = {
         "VZ.NE"
       ],
       "cad_price": 19.83,
-      "us_price": 47.49,
-      "k": 0.417562,
+      "us_price": 47.43,
+      "k": 0.41809,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
@@ -842,7 +842,7 @@ window.__RATES__ = {
         "WMT.NE"
       ],
       "cad_price": 52.28,
-      "us_price": 126.055,
+      "us_price": 126.04,
       "k": 0.414786,
       "k_method": "intraday",
       "k_minutes": 59,
@@ -871,9 +871,9 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Shopify",
       "aliases": [],
-      "cad_price": 200.93,
-      "us_price": 140.725,
-      "k": 1.426545,
+      "cad_price": 201.0,
+      "us_price": 140.92,
+      "k": 1.426541,
       "k_method": "intraday",
       "k_minutes": 385,
       "k_band_bp": 5.6,
@@ -885,8 +885,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "TD Bank",
       "aliases": [],
-      "cad_price": 160.48,
-      "us_price": 112.449,
+      "cad_price": 160.49,
+      "us_price": 112.47,
       "k": 1.426438,
       "k_method": "intraday",
       "k_minutes": 377,
@@ -899,8 +899,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Royal Bank of Canada",
       "aliases": [],
-      "cad_price": 267.7,
-      "us_price": 187.59,
+      "cad_price": 267.53,
+      "us_price": 187.5,
       "k": 1.426541,
       "k_method": "intraday",
       "k_minutes": 368,
@@ -913,8 +913,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Scotiabank",
       "aliases": [],
-      "cad_price": 119.97,
-      "us_price": 84.03,
+      "cad_price": 119.93,
+      "us_price": 84.04,
       "k": 1.426411,
       "k_method": "intraday",
       "k_minutes": 345,
@@ -927,9 +927,9 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Bank of Montreal",
       "aliases": [],
-      "cad_price": 230.43,
-      "us_price": 161.475,
-      "k": 1.426541,
+      "cad_price": 230.29,
+      "us_price": 161.57,
+      "k": 1.426536,
       "k_method": "intraday",
       "k_minutes": 310,
       "k_band_bp": 6.1,
@@ -941,8 +941,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "CIBC",
       "aliases": [],
-      "cad_price": 155.47,
-      "us_price": 108.9,
+      "cad_price": 155.43,
+      "us_price": 108.89,
       "k": 1.42664,
       "k_method": "intraday",
       "k_minutes": 359,
@@ -955,9 +955,9 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Enbridge",
       "aliases": [],
-      "cad_price": 69.185,
-      "us_price": 48.485,
-      "k": 1.426545,
+      "cad_price": 69.16,
+      "us_price": 48.47,
+      "k": 1.426554,
       "k_method": "intraday",
       "k_minutes": 385,
       "k_band_bp": 4.4,
@@ -969,8 +969,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "TC Energy",
       "aliases": [],
-      "cad_price": 95.19,
-      "us_price": 66.7,
+      "cad_price": 95.21,
+      "us_price": 66.66,
       "k": 1.426345,
       "k_method": "intraday",
       "k_minutes": 375,
@@ -983,8 +983,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Suncor",
       "aliases": [],
-      "cad_price": 96.75,
-      "us_price": 67.805,
+      "cad_price": 96.81,
+      "us_price": 67.83,
       "k": 1.426422,
       "k_method": "intraday",
       "k_minutes": 385,
@@ -997,8 +997,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Canadian Natural Resources",
       "aliases": [],
-      "cad_price": 67.17,
-      "us_price": 47.05,
+      "cad_price": 67.19,
+      "us_price": 47.06,
       "k": 1.426517,
       "k_method": "intraday",
       "k_minutes": 385,
@@ -1011,8 +1011,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Cenovus",
       "aliases": [],
-      "cad_price": 40.59,
-      "us_price": 28.44,
+      "cad_price": 40.6,
+      "us_price": 28.42,
       "k": 1.426532,
       "k_method": "intraday",
       "k_minutes": 385,
@@ -1025,9 +1025,9 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Manulife",
       "aliases": [],
-      "cad_price": 60.6,
-      "us_price": 42.455,
-      "k": 1.426457,
+      "cad_price": 60.57,
+      "us_price": 42.43,
+      "k": 1.426464,
       "k_method": "intraday",
       "k_minutes": 367,
       "k_band_bp": 5.1,
@@ -1040,10 +1040,10 @@ window.__RATES__ = {
       "name": "Sun Life",
       "aliases": [],
       "cad_price": 100.79,
-      "us_price": 70.62,
-      "k": 1.426579,
+      "us_price": 70.64,
+      "k": 1.426574,
       "k_method": "intraday",
-      "k_minutes": 232,
+      "k_minutes": 233,
       "k_band_bp": 5.9,
       "price_date": "2026-12-03"
     },
@@ -1053,8 +1053,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "CPKC",
       "aliases": [],
-      "cad_price": 136.89,
-      "us_price": 95.93,
+      "cad_price": 136.86,
+      "us_price": 96.0,
       "k": 1.426254,
       "k_method": "intraday",
       "k_minutes": 363,
@@ -1067,8 +1067,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Canadian National Railway",
       "aliases": [],
-      "cad_price": 183.73,
-      "us_price": 128.74,
+      "cad_price": 183.72,
+      "us_price": 128.8,
       "k": 1.426588,
       "k_method": "intraday",
       "k_minutes": 324,
@@ -1083,8 +1083,8 @@ window.__RATES__ = {
       "aliases": [
         "TECK.B"
       ],
-      "cad_price": 81.79,
-      "us_price": 57.33,
+      "cad_price": 81.81,
+      "us_price": 57.34,
       "k": 1.426451,
       "k_method": "intraday",
       "k_minutes": 368,
@@ -1097,8 +1097,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Agnico Eagle",
       "aliases": [],
-      "cad_price": 255.4,
-      "us_price": 178.92,
+      "cad_price": 255.44,
+      "us_price": 178.79,
       "k": 1.426528,
       "k_method": "intraday",
       "k_minutes": 360,
@@ -1111,9 +1111,9 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Waste Connections",
       "aliases": [],
-      "cad_price": 254.05,
-      "us_price": 177.975,
-      "k": 1.426431,
+      "cad_price": 254.11,
+      "us_price": 178.03,
+      "k": 1.42643,
       "k_method": "intraday",
       "k_minutes": 339,
       "k_band_bp": 5.3,
@@ -1125,8 +1125,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Restaurant Brands",
       "aliases": [],
-      "cad_price": 113.79,
-      "us_price": 79.735,
+      "cad_price": 113.86,
+      "us_price": 79.83,
       "k": 1.426354,
       "k_method": "intraday",
       "k_minutes": 314,
@@ -1139,8 +1139,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Brookfield Corp",
       "aliases": [],
-      "cad_price": 62.9,
-      "us_price": 44.05,
+      "cad_price": 62.99,
+      "us_price": 43.99,
       "k": 1.426278,
       "k_method": "intraday",
       "k_minutes": 375,
@@ -1153,8 +1153,8 @@ window.__RATES__ = {
       "type": "cross",
       "name": "Brookfield Asset Management",
       "aliases": [],
-      "cad_price": 78.985,
-      "us_price": 55.345,
+      "cad_price": 79.06,
+      "us_price": 55.41,
       "k": 1.426292,
       "k_method": "intraday",
       "k_minutes": 354,
