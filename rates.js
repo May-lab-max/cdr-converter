@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-08T03:09 UTC",
-  "usdcad_spot": 1.42668,
+  "generated_at": "2026-12-08T03:49 UTC",
+  "usdcad_spot": 1.4267,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -190,7 +190,7 @@ window.__RATES__ = {
       ],
       "cad_price": 5.91,
       "us_price": 98.55,
-      "k": 0.059935,
+      "k": 0.059936,
       "k_method": "intraday",
       "k_minutes": 163,
       "k_band_bp": 18.3,
@@ -543,7 +543,7 @@ window.__RATES__ = {
       ],
       "cad_price": 21.96,
       "us_price": 58.98,
-      "k": 0.372349,
+      "k": 0.372352,
       "k_method": "intraday",
       "k_minutes": 203,
       "k_band_bp": 7.1,
@@ -717,7 +717,7 @@ window.__RATES__ = {
       ],
       "cad_price": 21.3,
       "us_price": 128.2,
-      "k": 0.166004,
+      "k": 0.166006,
       "k_method": "intraday",
       "k_minutes": 305,
       "k_band_bp": 7.6,
@@ -876,7 +876,7 @@ window.__RATES__ = {
       "k": 1.424678,
       "k_method": "intraday",
       "k_minutes": 375,
-      "k_band_bp": 12.2,
+      "k_band_bp": 12.6,
       "price_date": "2026-12-07"
     },
     "TD.TO": {
@@ -887,7 +887,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 159.17,
       "us_price": 111.69,
-      "k": 1.42476,
+      "k": 1.424749,
       "k_method": "intraday",
       "k_minutes": 347,
       "k_band_bp": 10.3,
@@ -901,10 +901,10 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 268.07,
       "us_price": 188.07,
-      "k": 1.424694,
+      "k": 1.424697,
       "k_method": "intraday",
       "k_minutes": 323,
-      "k_band_bp": 10.3,
+      "k_band_bp": 10.2,
       "price_date": "2026-12-07"
     },
     "BNS.TO": {
@@ -971,7 +971,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 94.91,
       "us_price": 66.59,
-      "k": 1.424713,
+      "k": 1.424711,
       "k_method": "intraday",
       "k_minutes": 380,
       "k_band_bp": 10.7,
@@ -1088,7 +1088,7 @@ window.__RATES__ = {
       "k": 1.42487,
       "k_method": "intraday",
       "k_minutes": 361,
-      "k_band_bp": 11.2,
+      "k_band_bp": 11.1,
       "price_date": "2026-12-07"
     },
     "AEM.TO": {
@@ -1144,7 +1144,7 @@ window.__RATES__ = {
       "k": 1.424373,
       "k_method": "intraday",
       "k_minutes": 385,
-      "k_band_bp": 10.7,
+      "k_band_bp": 10.5,
       "price_date": "2026-12-07"
     },
     "BAM.TO": {
