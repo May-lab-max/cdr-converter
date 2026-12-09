@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:06 UTC",
-  "usdcad_spot": 1.42553,
+  "generated_at": "2026-12-09T00:18 UTC",
+  "usdcad_spot": 1.42494,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -10,13 +10,13 @@
       "aliases": [
         "AAPL.NE"
       ],
-      "cad_price": 48.87,
-      "us_price": 349.46,
-      "k": 0.139933,
+      "cad_price": 49.59,
+      "us_price": 354.05,
+      "k": 0.139922,
       "k_method": "intraday",
-      "k_minutes": 96,
-      "k_band_bp": 4.9,
-      "price_date": "2026-12-07"
+      "k_minutes": 94,
+      "k_band_bp": 3.8,
+      "price_date": "2026-12-08"
     },
     "ABBV.TO": {
       "cad_symbol": "ABBV.TO",
@@ -42,13 +42,13 @@
       "aliases": [
         "ABNB.NE"
       ],
-      "cad_price": 30.41,
-      "us_price": 184.18,
-      "k": 0.16511,
+      "cad_price": 30.66,
+      "us_price": 185.76,
+      "k": 0.165052,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
-      "price_date": "2026-12-07"
+      "price_date": "2026-12-08"
     },
     "ADBE.TO": {
       "cad_symbol": "ADBE.TO",
@@ -58,13 +58,13 @@
       "aliases": [
         "ADBE.NE"
       ],
-      "cad_price": 8.15,
-      "us_price": 214.91,
-      "k": 0.037933,
+      "cad_price": 8.36,
+      "us_price": 220.58,
+      "k": 0.037931,
       "k_method": "intraday",
-      "k_minutes": 51,
+      "k_minutes": 54,
       "k_band_bp": 12.0,
-      "price_date": "2026-12-07"
+      "price_date": "2026-12-08"
     },
     "AMD.TO": {
       "cad_symbol": "AMD.TO",
@@ -74,13 +74,13 @@
       "aliases": [
         "AMD.NE"
       ],
-      "cad_price": 11.03,
-      "us_price": 428.69,
-      "k": 0.025741,
+      "cad_price": 10.78,
+      "us_price": 418.96,
+      "k": 0.025745,
       "k_method": "intraday",
-      "k_minutes": 314,
-      "k_band_bp": 9.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 286,
+      "k_band_bp": 9.2,
+      "price_date": "2026-12-08"
     },
     "AMAT.TO": {
       "cad_symbol": "AMAT.TO",
@@ -90,13 +90,13 @@
       "aliases": [
         "AMAT.NE"
       ],
-      "cad_price": 34.46,
-      "us_price": 312.06,
+      "cad_price": 34.88,
+      "us_price": 316.38,
       "k": 0.110292,
       "k_method": "intraday",
-      "k_minutes": 95,
-      "k_band_bp": 10.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 43,
+      "k_band_bp": 10.0,
+      "price_date": "2026-12-08"
     },
     "AMZN.TO": {
       "cad_symbol": "AMZN.TO",
@@ -106,13 +106,13 @@
       "aliases": [
         "AMZN.NE"
       ],
-      "cad_price": 29.0,
-      "us_price": 255.26,
-      "k": 0.113528,
+      "cad_price": 29.44,
+      "us_price": 259.43,
+      "k": 0.113494,
       "k_method": "intraday",
-      "k_minutes": 186,
-      "k_band_bp": 5.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 229,
+      "k_band_bp": 5.3,
+      "price_date": "2026-12-08"
     },
     "AVGO.TO": {
       "cad_symbol": "AVGO.TO",
@@ -122,13 +122,13 @@
       "aliases": [
         "AVGO.NE"
       ],
-      "cad_price": 11.76,
-      "us_price": 310.22,
-      "k": 0.037883,
+      "cad_price": 11.82,
+      "us_price": 312.04,
+      "k": 0.037869,
       "k_method": "intraday",
-      "k_minutes": 273,
-      "k_band_bp": 8.9,
-      "price_date": "2026-12-07"
+      "k_minutes": 230,
+      "k_band_bp": 7.5,
+      "price_date": "2026-12-08"
     },
     "AXP.TO": {
       "cad_symbol": "AXP.TO",
@@ -138,13 +138,13 @@
       "aliases": [
         "AXP.NE"
       ],
-      "cad_price": 26.91,
-      "us_price": 320.43,
-      "k": 0.083969,
+      "cad_price": 26.03,
+      "us_price": 309.88,
+      "k": 0.083991,
       "k_method": "intraday",
-      "k_minutes": 20,
-      "k_band_bp": 8.7,
-      "price_date": "2026-12-02"
+      "k_minutes": 28,
+      "k_band_bp": 6.4,
+      "price_date": "2026-12-08"
     },
     "BA.TO": {
       "cad_symbol": "BA.TO",
@@ -154,13 +154,13 @@
       "aliases": [
         "BA.NE"
       ],
-      "cad_price": 27.1,
-      "us_price": 164.99,
-      "k": 0.164414,
+      "cad_price": 27.0,
+      "us_price": 163.92,
+      "k": 0.164411,
       "k_method": "intraday",
-      "k_minutes": 93,
-      "k_band_bp": 7.8,
-      "price_date": "2026-12-07"
+      "k_minutes": 55,
+      "k_band_bp": 8.1,
+      "price_date": "2026-12-08"
     },
     "BRK.TO": {
       "cad_symbol": "BRK.TO",
@@ -172,13 +172,13 @@
         "BRK.B",
         "BRK.NE"
       ],
-      "cad_price": 41.48,
-      "us_price": 576.28,
-      "k": 0.071981,
+      "cad_price": 41.54,
+      "us_price": 577.37,
+      "k": 0.071979,
       "k_method": "intraday",
-      "k_minutes": 80,
-      "k_band_bp": 5.5,
-      "price_date": "2026-12-07"
+      "k_minutes": 65,
+      "k_band_bp": 4.1,
+      "price_date": "2026-12-08"
     },
     "COIN.TO": {
       "cad_symbol": "COIN.TO",
@@ -188,13 +188,13 @@
       "aliases": [
         "COIN.NE"
       ],
-      "cad_price": 5.91,
-      "us_price": 98.55,
-      "k": 0.059935,
+      "cad_price": 5.92,
+      "us_price": 98.67,
+      "k": 0.059979,
       "k_method": "intraday",
-      "k_minutes": 163,
-      "k_band_bp": 18.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 142,
+      "k_band_bp": 15.8,
+      "price_date": "2026-12-08"
     },
     "COST.TO": {
       "cad_symbol": "COST.TO",
@@ -204,13 +204,13 @@
       "aliases": [
         "COST.NE"
       ],
-      "cad_price": 48.53,
-      "us_price": 1096.73,
-      "k": 0.044249,
+      "cad_price": 48.01,
+      "us_price": 1085.86,
+      "k": 0.044244,
       "k_method": "intraday",
-      "k_minutes": 77,
-      "k_band_bp": 4.9,
-      "price_date": "2026-12-07"
+      "k_minutes": 75,
+      "k_band_bp": 5.4,
+      "price_date": "2026-12-08"
     },
     "CRM.TO": {
       "cad_symbol": "CRM.TO",
@@ -220,13 +220,13 @@
       "aliases": [
         "CRM.NE"
       ],
-      "cad_price": 13.61,
-      "us_price": 180.21,
-      "k": 0.075545,
+      "cad_price": 13.86,
+      "us_price": 183.38,
+      "k": 0.075512,
       "k_method": "intraday",
-      "k_minutes": 49,
-      "k_band_bp": 10.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 55,
+      "k_band_bp": 12.2,
+      "price_date": "2026-12-08"
     },
     "CSCO.TO": {
       "cad_symbol": "CSCO.TO",
@@ -236,13 +236,13 @@
       "aliases": [
         "CSCO.NE"
       ],
-      "cad_price": 52.65,
-      "us_price": 110.64,
-      "k": 0.47581,
+      "cad_price": 55.65,
+      "us_price": 117.01,
+      "k": 0.475733,
       "k_method": "intraday",
-      "k_minutes": 69,
-      "k_band_bp": 10.8,
-      "price_date": "2026-12-07"
+      "k_minutes": 104,
+      "k_band_bp": 8.5,
+      "price_date": "2026-12-08"
     },
     "CVS.TO": {
       "cad_symbol": "CVS.TO",
@@ -252,13 +252,13 @@
       "aliases": [
         "CVS.NE"
       ],
-      "cad_price": 19.26,
-      "us_price": 81.0,
-      "k": 0.238154,
-      "k_method": "intraday",
-      "k_minutes": 32,
-      "k_band_bp": 3.9,
-      "price_date": "2026-12-01"
+      "cad_price": 19.86,
+      "us_price": 83.31,
+      "k": 0.238387,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-08"
     },
     "DIS.TO": {
       "cad_symbol": "DIS.TO",
@@ -269,12 +269,12 @@
         "DIS.NE"
       ],
       "cad_price": 14.73,
-      "us_price": 132.94,
-      "k": 0.110744,
+      "us_price": 133.07,
+      "k": 0.110735,
       "k_method": "intraday",
-      "k_minutes": 29,
-      "k_band_bp": 7.0,
-      "price_date": "2026-12-07"
+      "k_minutes": 23,
+      "k_band_bp": 9.1,
+      "price_date": "2026-12-08"
     },
     "GE.TO": {
       "cad_symbol": "GE.TO",
@@ -301,13 +301,13 @@
         "GOOGL",
         "GOOG.NE"
       ],
-      "cad_price": 44.97,
-      "us_price": 283.98,
-      "k": 0.158393,
+      "cad_price": 44.42,
+      "us_price": 280.06,
+      "k": 0.158419,
       "k_method": "intraday",
-      "k_minutes": 270,
-      "k_band_bp": 5.5,
-      "price_date": "2026-12-07"
+      "k_minutes": 299,
+      "k_band_bp": 4.9,
+      "price_date": "2026-12-08"
     },
     "GS.TO": {
       "cad_symbol": "GS.TO",
@@ -317,13 +317,13 @@
       "aliases": [
         "GS.NE"
       ],
-      "cad_price": 37.96,
-      "us_price": 801.5,
+      "cad_price": 38.18,
+      "us_price": 806.23,
       "k": 0.047317,
       "k_method": "intraday",
-      "k_minutes": 45,
-      "k_band_bp": 8.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 52,
+      "k_band_bp": 7.7,
+      "price_date": "2026-12-08"
     },
     "HD.TO": {
       "cad_symbol": "HD.TO",
@@ -365,13 +365,13 @@
       "aliases": [
         "IBM.NE"
       ],
-      "cad_price": 39.25,
-      "us_price": 268.08,
-      "k": 0.146364,
+      "cad_price": 41.95,
+      "us_price": 286.19,
+      "k": 0.146354,
       "k_method": "intraday",
-      "k_minutes": 76,
-      "k_band_bp": 9.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 137,
+      "k_band_bp": 10.1,
+      "price_date": "2026-12-08"
     },
     "INTC.TO": {
       "cad_symbol": "INTC.TO",
@@ -381,13 +381,13 @@
       "aliases": [
         "INTC.NE"
       ],
-      "cad_price": 31.09,
-      "us_price": 55.64,
-      "k": 0.558986,
+      "cad_price": 30.95,
+      "us_price": 55.35,
+      "k": 0.55909,
       "k_method": "intraday",
-      "k_minutes": 245,
-      "k_band_bp": 9.0,
-      "price_date": "2026-12-07"
+      "k_minutes": 220,
+      "k_band_bp": 8.7,
+      "price_date": "2026-12-08"
     },
     "JNJ.TO": {
       "cad_symbol": "JNJ.TO",
@@ -413,13 +413,13 @@
       "aliases": [
         "JPM.NE"
       ],
-      "cad_price": 39.82,
-      "us_price": 314.78,
-      "k": 0.126541,
+      "cad_price": 39.43,
+      "us_price": 311.53,
+      "k": 0.126553,
       "k_method": "intraday",
-      "k_minutes": 38,
-      "k_band_bp": 4.0,
-      "price_date": "2026-12-07"
+      "k_minutes": 82,
+      "k_band_bp": 6.2,
+      "price_date": "2026-12-08"
     },
     "LLY.TO": {
       "cad_symbol": "LLY.TO",
@@ -429,13 +429,13 @@
       "aliases": [
         "LLY.NE"
       ],
-      "cad_price": 50.78,
-      "us_price": 1428.54,
-      "k": 0.035543,
+      "cad_price": 50.57,
+      "us_price": 1424.1,
+      "k": 0.035536,
       "k_method": "intraday",
-      "k_minutes": 87,
-      "k_band_bp": 6.0,
-      "price_date": "2026-12-07"
+      "k_minutes": 57,
+      "k_band_bp": 8.4,
+      "price_date": "2026-12-08"
     },
     "MA.TO": {
       "cad_symbol": "MA.TO",
@@ -461,13 +461,13 @@
       "aliases": [
         "MCD.NE"
       ],
-      "cad_price": 23.7,
-      "us_price": 284.07,
-      "k": 0.083454,
+      "cad_price": 23.63,
+      "us_price": 283.35,
+      "k": 0.083423,
       "k_method": "intraday",
-      "k_minutes": 54,
-      "k_band_bp": 5.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 29,
+      "k_band_bp": 4.8,
+      "price_date": "2026-12-08"
     },
     "META.TO": {
       "cad_symbol": "META.TO",
@@ -477,13 +477,13 @@
       "aliases": [
         "META.NE"
       ],
-      "cad_price": 34.29,
-      "us_price": 650.6,
-      "k": 0.052728,
+      "cad_price": 34.81,
+      "us_price": 660.62,
+      "k": 0.052719,
       "k_method": "intraday",
-      "k_minutes": 292,
-      "k_band_bp": 7.0,
-      "price_date": "2026-12-07"
+      "k_minutes": 285,
+      "k_band_bp": 6.3,
+      "price_date": "2026-12-08"
     },
     "MRK.TO": {
       "cad_symbol": "MRK.TO",
@@ -493,13 +493,13 @@
       "aliases": [
         "MRK.NE"
       ],
-      "cad_price": 31.75,
-      "us_price": 143.05,
-      "k": 0.22195,
+      "cad_price": 31.83,
+      "us_price": 143.85,
+      "k": 0.221272,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
-      "price_date": "2026-12-07"
+      "price_date": "2026-12-08"
     },
     "MSFT.TO": {
       "cad_symbol": "MSFT.TO",
@@ -509,13 +509,13 @@
       "aliases": [
         "MSFT.NE"
       ],
-      "cad_price": 31.87,
-      "us_price": 458.57,
-      "k": 0.069493,
+      "cad_price": 33.13,
+      "us_price": 476.88,
+      "k": 0.069497,
       "k_method": "intraday",
-      "k_minutes": 217,
-      "k_band_bp": 5.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 247,
+      "k_band_bp": 4.7,
+      "price_date": "2026-12-08"
     },
     "MU.TO": {
       "cad_symbol": "MU.TO",
@@ -525,13 +525,13 @@
       "aliases": [
         "MU.NE"
       ],
-      "cad_price": 29.66,
-      "us_price": 678.12,
-      "k": 0.043655,
+      "cad_price": 29.05,
+      "us_price": 665.15,
+      "k": 0.043665,
       "k_method": "intraday",
-      "k_minutes": 375,
-      "k_band_bp": 6.0,
-      "price_date": "2026-12-07"
+      "k_minutes": 343,
+      "k_band_bp": 5.9,
+      "price_date": "2026-12-08"
     },
     "NFLX.TO": {
       "cad_symbol": "NFLX.TO",
@@ -541,13 +541,13 @@
       "aliases": [
         "NFLX.NE"
       ],
-      "cad_price": 21.96,
-      "us_price": 58.98,
-      "k": 0.372349,
+      "cad_price": 22.12,
+      "us_price": 59.46,
+      "k": 0.372358,
       "k_method": "intraday",
-      "k_minutes": 203,
-      "k_band_bp": 7.1,
-      "price_date": "2026-12-07"
+      "k_minutes": 160,
+      "k_band_bp": 6.4,
+      "price_date": "2026-12-08"
     },
     "NKE.TO": {
       "cad_symbol": "NKE.TO",
@@ -557,13 +557,13 @@
       "aliases": [
         "NKE.NE"
       ],
-      "cad_price": 6.07,
-      "us_price": 34.19,
-      "k": 0.17771,
+      "cad_price": 6.12,
+      "us_price": 34.38,
+      "k": 0.177833,
       "k_method": "intraday",
-      "k_minutes": 40,
-      "k_band_bp": 10.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 46,
+      "k_band_bp": 10.7,
+      "price_date": "2026-12-08"
     },
     "NVDA.TO": {
       "cad_symbol": "NVDA.TO",
@@ -573,13 +573,13 @@
       "aliases": [
         "NVDA.NE"
       ],
-      "cad_price": 29.04,
-      "us_price": 130.87,
-      "k": 0.222008,
+      "cad_price": 28.8,
+      "us_price": 129.86,
+      "k": 0.221873,
       "k_method": "intraday",
-      "k_minutes": 385,
-      "k_band_bp": 6.1,
-      "price_date": "2026-12-07"
+      "k_minutes": 380,
+      "k_band_bp": 5.1,
+      "price_date": "2026-12-08"
     },
     "ORCL.NE": {
       "cad_symbol": "ORCL.NE",
@@ -603,13 +603,13 @@
       "aliases": [
         "PEP.NE"
       ],
-      "cad_price": 20.24,
-      "us_price": 137.65,
-      "k": 0.147178,
+      "cad_price": 20.2,
+      "us_price": 137.1,
+      "k": 0.147169,
       "k_method": "intraday",
-      "k_minutes": 38,
-      "k_band_bp": 6.5,
-      "price_date": "2026-12-07"
+      "k_minutes": 24,
+      "k_band_bp": 5.8,
+      "price_date": "2026-12-08"
     },
     "PFE.TO": {
       "cad_symbol": "PFE.TO",
@@ -619,13 +619,13 @@
       "aliases": [
         "PFE.NE"
       ],
-      "cad_price": 12.79,
-      "us_price": 28.92,
-      "k": 0.442524,
+      "cad_price": 12.7,
+      "us_price": 28.73,
+      "k": 0.442429,
       "k_method": "intraday",
-      "k_minutes": 41,
-      "k_band_bp": 8.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 49,
+      "k_band_bp": 10.8,
+      "price_date": "2026-12-08"
     },
     "PG.TO": {
       "cad_symbol": "PG.TO",
@@ -635,13 +635,13 @@
       "aliases": [
         "PG.NE"
       ],
-      "cad_price": 28.92,
-      "us_price": 176.77,
-      "k": 0.163602,
+      "cad_price": 29.0,
+      "us_price": 177.08,
+      "k": 0.163768,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
-      "price_date": "2026-12-07"
+      "price_date": "2026-12-08"
     },
     "PLTR.TO": {
       "cad_symbol": "PLTR.TO",
@@ -651,13 +651,13 @@
       "aliases": [
         "PLTR.NE"
       ],
-      "cad_price": 13.3,
-      "us_price": 177.56,
-      "k": 0.074961,
+      "cad_price": 13.81,
+      "us_price": 184.42,
+      "k": 0.074943,
       "k_method": "intraday",
-      "k_minutes": 95,
-      "k_band_bp": 9.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 112,
+      "k_band_bp": 9.4,
+      "price_date": "2026-12-08"
     },
     "PYPL.TO": {
       "cad_symbol": "PYPL.TO",
@@ -667,13 +667,13 @@
       "aliases": [
         "PYPL.NE"
       ],
-      "cad_price": 4.09,
-      "us_price": 57.84,
-      "k": 0.07079,
+      "cad_price": 4.045,
+      "us_price": 57.11,
+      "k": 0.070755,
       "k_method": "intraday",
-      "k_minutes": 38,
-      "k_band_bp": 12.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 31,
+      "k_band_bp": 16.9,
+      "price_date": "2026-12-08"
     },
     "QCOM.TO": {
       "cad_symbol": "QCOM.TO",
@@ -683,13 +683,13 @@
       "aliases": [
         "QCOM.NE"
       ],
-      "cad_price": 20.08,
-      "us_price": 155.93,
-      "k": 0.128745,
+      "cad_price": 20.16,
+      "us_price": 156.7,
+      "k": 0.128794,
       "k_method": "intraday",
-      "k_minutes": 70,
-      "k_band_bp": 10.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 32,
+      "k_band_bp": 10.4,
+      "price_date": "2026-12-08"
     },
     "SBUX.TO": {
       "cad_symbol": "SBUX.TO",
@@ -699,13 +699,13 @@
       "aliases": [
         "SBUX.NE"
       ],
-      "cad_price": 29.85,
-      "us_price": 109.24,
-      "k": 0.273252,
+      "cad_price": 29.59,
+      "us_price": 108.55,
+      "k": 0.272593,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
-      "price_date": "2026-12-07"
+      "price_date": "2026-12-08"
     },
     "SPCX.TO": {
       "cad_symbol": "SPCX.TO",
@@ -715,13 +715,13 @@
       "aliases": [
         "SPCX.NE"
       ],
-      "cad_price": 21.3,
-      "us_price": 128.2,
-      "k": 0.166004,
+      "cad_price": 22.42,
+      "us_price": 135.125,
+      "k": 0.165921,
       "k_method": "intraday",
-      "k_minutes": 305,
-      "k_band_bp": 7.6,
-      "price_date": "2026-12-07"
+      "k_minutes": 329,
+      "k_band_bp": 7.3,
+      "price_date": "2026-12-08"
     },
     "TSLA.TO": {
       "cad_symbol": "TSLA.TO",
@@ -731,13 +731,13 @@
       "aliases": [
         "TSLA.NE"
       ],
-      "cad_price": 31.75,
-      "us_price": 368.12,
-      "k": 0.086147,
+      "cad_price": 31.42,
+      "us_price": 364.7,
+      "k": 0.086125,
       "k_method": "intraday",
-      "k_minutes": 340,
-      "k_band_bp": 6.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 291,
+      "k_band_bp": 6.1,
+      "price_date": "2026-12-08"
     },
     "TXN.TO": {
       "cad_symbol": "TXN.TO",
@@ -763,13 +763,13 @@
       "aliases": [
         "UBER.NE"
       ],
-      "cad_price": 9.29,
-      "us_price": 63.86,
-      "k": 0.145477,
+      "cad_price": 9.09,
+      "us_price": 62.38,
+      "k": 0.14544,
       "k_method": "intraday",
-      "k_minutes": 127,
-      "k_band_bp": 8.8,
-      "price_date": "2026-12-07"
+      "k_minutes": 139,
+      "k_band_bp": 9.2,
+      "price_date": "2026-12-08"
     },
     "UNH.TO": {
       "cad_symbol": "UNH.TO",
@@ -779,13 +779,13 @@
       "aliases": [
         "UNH.NE"
       ],
-      "cad_price": 16.3,
-      "us_price": 358.6,
-      "k": 0.045451,
+      "cad_price": 16.44,
+      "us_price": 361.58,
+      "k": 0.045445,
       "k_method": "intraday",
-      "k_minutes": 47,
-      "k_band_bp": 8.5,
-      "price_date": "2026-12-07"
+      "k_minutes": 26,
+      "k_band_bp": 8.7,
+      "price_date": "2026-12-08"
     },
     "UPS.TO": {
       "cad_symbol": "UPS.TO",
@@ -810,12 +810,12 @@
       "name": "Visa",
       "aliases": [],
       "cad_price": 0.21,
-      "us_price": 424.97,
-      "k": 0.000481,
-      "k_method": "intraday",
-      "k_minutes": 20,
-      "k_band_bp": 149.6,
-      "price_date": "2026-12-01"
+      "us_price": 430.33,
+      "k": 0.000488,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-03"
     },
     "VZ.TO": {
       "cad_symbol": "VZ.TO",
@@ -825,13 +825,13 @@
       "aliases": [
         "VZ.NE"
       ],
-      "cad_price": 20.33,
-      "us_price": 48.72,
-      "k": 0.417282,
+      "cad_price": 20.49,
+      "us_price": 49.03,
+      "k": 0.417907,
       "k_method": "close",
       "k_minutes": null,
       "k_band_bp": null,
-      "price_date": "2026-12-07"
+      "price_date": "2026-12-08"
     },
     "WMT.TO": {
       "cad_symbol": "WMT.TO",
@@ -841,13 +841,13 @@
       "aliases": [
         "WMT.NE"
       ],
-      "cad_price": 52.12,
-      "us_price": 125.72,
-      "k": 0.414626,
+      "cad_price": 52.37,
+      "us_price": 126.31,
+      "k": 0.414593,
       "k_method": "intraday",
-      "k_minutes": 78,
-      "k_band_bp": 4.1,
-      "price_date": "2026-12-07"
+      "k_minutes": 101,
+      "k_band_bp": 4.0,
+      "price_date": "2026-12-08"
     },
     "XOM.TO": {
       "cad_symbol": "XOM.TO",
@@ -871,13 +871,13 @@
       "type": "cross",
       "name": "Shopify",
       "aliases": [],
-      "cad_price": 209.63,
-      "us_price": 147.02,
-      "k": 1.424678,
+      "cad_price": 215.07,
+      "us_price": 150.85,
+      "k": 1.425116,
       "k_method": "intraday",
-      "k_minutes": 375,
-      "k_band_bp": 12.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 370,
+      "k_band_bp": 10.7,
+      "price_date": "2026-12-08"
     },
     "TD.TO": {
       "cad_symbol": "TD.TO",
@@ -885,13 +885,13 @@
       "type": "cross",
       "name": "TD Bank",
       "aliases": [],
-      "cad_price": 159.17,
-      "us_price": 111.69,
-      "k": 1.42476,
+      "cad_price": 161.51,
+      "us_price": 113.38,
+      "k": 1.425066,
       "k_method": "intraday",
-      "k_minutes": 347,
-      "k_band_bp": 10.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 343,
+      "k_band_bp": 10.0,
+      "price_date": "2026-12-08"
     },
     "RY.TO": {
       "cad_symbol": "RY.TO",
@@ -899,13 +899,13 @@
       "type": "cross",
       "name": "Royal Bank of Canada",
       "aliases": [],
-      "cad_price": 268.07,
-      "us_price": 188.07,
-      "k": 1.424694,
+      "cad_price": 269.97,
+      "us_price": 189.5,
+      "k": 1.424985,
       "k_method": "intraday",
-      "k_minutes": 323,
-      "k_band_bp": 10.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 320,
+      "k_band_bp": 9.7,
+      "price_date": "2026-12-08"
     },
     "BNS.TO": {
       "cad_symbol": "BNS.TO",
@@ -913,13 +913,13 @@
       "type": "cross",
       "name": "Scotiabank",
       "aliases": [],
-      "cad_price": 118.21,
-      "us_price": 82.96,
-      "k": 1.424663,
+      "cad_price": 119.19,
+      "us_price": 83.59,
+      "k": 1.424905,
       "k_method": "intraday",
-      "k_minutes": 365,
-      "k_band_bp": 10.9,
-      "price_date": "2026-12-07"
+      "k_minutes": 339,
+      "k_band_bp": 9.9,
+      "price_date": "2026-12-08"
     },
     "BMO.TO": {
       "cad_symbol": "BMO.TO",
@@ -927,13 +927,13 @@
       "type": "cross",
       "name": "Bank of Montreal",
       "aliases": [],
-      "cad_price": 227.15,
-      "us_price": 159.26,
-      "k": 1.424813,
+      "cad_price": 227.68,
+      "us_price": 159.75,
+      "k": 1.425009,
       "k_method": "intraday",
-      "k_minutes": 235,
-      "k_band_bp": 11.8,
-      "price_date": "2026-12-07"
+      "k_minutes": 210,
+      "k_band_bp": 11.6,
+      "price_date": "2026-12-08"
     },
     "CM.TO": {
       "cad_symbol": "CM.TO",
@@ -941,13 +941,13 @@
       "type": "cross",
       "name": "CIBC",
       "aliases": [],
-      "cad_price": 155.42,
-      "us_price": 109.0,
-      "k": 1.42479,
+      "cad_price": 156.78,
+      "us_price": 110.03,
+      "k": 1.425084,
       "k_method": "intraday",
-      "k_minutes": 309,
-      "k_band_bp": 11.4,
-      "price_date": "2026-12-07"
+      "k_minutes": 276,
+      "k_band_bp": 9.2,
+      "price_date": "2026-12-08"
     },
     "ENB.TO": {
       "cad_symbol": "ENB.TO",
@@ -955,13 +955,13 @@
       "type": "cross",
       "name": "Enbridge",
       "aliases": [],
-      "cad_price": 69.03,
-      "us_price": 48.47,
-      "k": 1.424786,
+      "cad_price": 69.38,
+      "us_price": 48.71,
+      "k": 1.425044,
       "k_method": "intraday",
-      "k_minutes": 385,
-      "k_band_bp": 10.3,
-      "price_date": "2026-12-07"
+      "k_minutes": 379,
+      "k_band_bp": 9.3,
+      "price_date": "2026-12-08"
     },
     "TRP.TO": {
       "cad_symbol": "TRP.TO",
@@ -969,13 +969,13 @@
       "type": "cross",
       "name": "TC Energy",
       "aliases": [],
-      "cad_price": 94.91,
-      "us_price": 66.59,
-      "k": 1.424713,
+      "cad_price": 95.35,
+      "us_price": 66.94,
+      "k": 1.424914,
       "k_method": "intraday",
-      "k_minutes": 380,
-      "k_band_bp": 10.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 365,
+      "k_band_bp": 9.7,
+      "price_date": "2026-12-08"
     },
     "SU.TO": {
       "cad_symbol": "SU.TO",
@@ -983,13 +983,13 @@
       "type": "cross",
       "name": "Suncor",
       "aliases": [],
-      "cad_price": 96.78,
-      "us_price": 67.93,
-      "k": 1.424708,
+      "cad_price": 97.63,
+      "us_price": 68.5,
+      "k": 1.425029,
       "k_method": "intraday",
-      "k_minutes": 382,
-      "k_band_bp": 10.6,
-      "price_date": "2026-12-07"
+      "k_minutes": 380,
+      "k_band_bp": 9.6,
+      "price_date": "2026-12-08"
     },
     "CNQ.TO": {
       "cad_symbol": "CNQ.TO",
@@ -997,13 +997,13 @@
       "type": "cross",
       "name": "Canadian Natural Resources",
       "aliases": [],
-      "cad_price": 67.0,
-      "us_price": 47.0,
-      "k": 1.424742,
+      "cad_price": 67.37,
+      "us_price": 47.3,
+      "k": 1.425045,
       "k_method": "intraday",
-      "k_minutes": 384,
-      "k_band_bp": 10.4,
-      "price_date": "2026-12-07"
+      "k_minutes": 382,
+      "k_band_bp": 9.8,
+      "price_date": "2026-12-08"
     },
     "CVE.TO": {
       "cad_symbol": "CVE.TO",
@@ -1011,13 +1011,13 @@
       "type": "cross",
       "name": "Cenovus",
       "aliases": [],
-      "cad_price": 39.82,
-      "us_price": 27.92,
-      "k": 1.424843,
+      "cad_price": 39.97,
+      "us_price": 28.03,
+      "k": 1.425047,
       "k_method": "intraday",
-      "k_minutes": 385,
-      "k_band_bp": 10.5,
-      "price_date": "2026-12-07"
+      "k_minutes": 384,
+      "k_band_bp": 9.6,
+      "price_date": "2026-12-08"
     },
     "MFC.TO": {
       "cad_symbol": "MFC.TO",
@@ -1025,13 +1025,13 @@
       "type": "cross",
       "name": "Manulife",
       "aliases": [],
-      "cad_price": 59.91,
-      "us_price": 42.01,
-      "k": 1.424748,
+      "cad_price": 60.68,
+      "us_price": 42.58,
+      "k": 1.425136,
       "k_method": "intraday",
-      "k_minutes": 374,
-      "k_band_bp": 10.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 363,
+      "k_band_bp": 9.6,
+      "price_date": "2026-12-08"
     },
     "SLF.TO": {
       "cad_symbol": "SLF.TO",
@@ -1039,13 +1039,13 @@
       "type": "cross",
       "name": "Sun Life",
       "aliases": [],
-      "cad_price": 100.24,
-      "us_price": 70.41,
-      "k": 1.424655,
+      "cad_price": 100.94,
+      "us_price": 70.85,
+      "k": 1.425078,
       "k_method": "intraday",
-      "k_minutes": 196,
-      "k_band_bp": 11.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 205,
+      "k_band_bp": 10.5,
+      "price_date": "2026-12-08"
     },
     "CP.TO": {
       "cad_symbol": "CP.TO",
@@ -1053,13 +1053,13 @@
       "type": "cross",
       "name": "CPKC",
       "aliases": [],
-      "cad_price": 134.73,
-      "us_price": 94.59,
-      "k": 1.424774,
+      "cad_price": 131.38,
+      "us_price": 92.22,
+      "k": 1.425007,
       "k_method": "intraday",
-      "k_minutes": 343,
-      "k_band_bp": 11.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 376,
+      "k_band_bp": 9.3,
+      "price_date": "2026-12-08"
     },
     "CNR.TO": {
       "cad_symbol": "CNR.TO",
@@ -1067,13 +1067,13 @@
       "type": "cross",
       "name": "Canadian National Railway",
       "aliases": [],
-      "cad_price": 180.95,
-      "us_price": 127.01,
-      "k": 1.424705,
+      "cad_price": 178.13,
+      "us_price": 124.92,
+      "k": 1.425002,
       "k_method": "intraday",
-      "k_minutes": 277,
-      "k_band_bp": 11.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 326,
+      "k_band_bp": 9.8,
+      "price_date": "2026-12-08"
     },
     "TECK-B.TO": {
       "cad_symbol": "TECK-B.TO",
@@ -1083,13 +1083,13 @@
       "aliases": [
         "TECK.B"
       ],
-      "cad_price": 79.54,
-      "us_price": 55.81,
-      "k": 1.42487,
+      "cad_price": 79.52,
+      "us_price": 55.87,
+      "k": 1.425107,
       "k_method": "intraday",
-      "k_minutes": 361,
-      "k_band_bp": 11.2,
-      "price_date": "2026-12-07"
+      "k_minutes": 365,
+      "k_band_bp": 10.2,
+      "price_date": "2026-12-08"
     },
     "AEM.TO": {
       "cad_symbol": "AEM.TO",
@@ -1097,13 +1097,13 @@
       "type": "cross",
       "name": "Agnico Eagle",
       "aliases": [],
-      "cad_price": 255.97,
-      "us_price": 179.67,
-      "k": 1.425015,
+      "cad_price": 256.19,
+      "us_price": 179.89,
+      "k": 1.425262,
       "k_method": "intraday",
-      "k_minutes": 301,
-      "k_band_bp": 12.9,
-      "price_date": "2026-12-07"
+      "k_minutes": 310,
+      "k_band_bp": 11.7,
+      "price_date": "2026-12-08"
     },
     "WCN.TO": {
       "cad_symbol": "WCN.TO",
@@ -1111,13 +1111,13 @@
       "type": "cross",
       "name": "Waste Connections",
       "aliases": [],
-      "cad_price": 256.87,
-      "us_price": 180.51,
-      "k": 1.424528,
+      "cad_price": 257.9,
+      "us_price": 181.03,
+      "k": 1.424907,
       "k_method": "intraday",
-      "k_minutes": 259,
-      "k_band_bp": 11.5,
-      "price_date": "2026-12-07"
+      "k_minutes": 296,
+      "k_band_bp": 10.7,
+      "price_date": "2026-12-08"
     },
     "QSR.TO": {
       "cad_symbol": "QSR.TO",
@@ -1125,13 +1125,13 @@
       "type": "cross",
       "name": "Restaurant Brands",
       "aliases": [],
-      "cad_price": 114.3,
-      "us_price": 80.25,
-      "k": 1.424811,
+      "cad_price": 113.14,
+      "us_price": 79.37,
+      "k": 1.425087,
       "k_method": "intraday",
-      "k_minutes": 297,
-      "k_band_bp": 11.1,
-      "price_date": "2026-12-07"
+      "k_minutes": 268,
+      "k_band_bp": 10.3,
+      "price_date": "2026-12-08"
     },
     "BN.TO": {
       "cad_symbol": "BN.TO",
@@ -1139,13 +1139,13 @@
       "type": "cross",
       "name": "Brookfield Corp",
       "aliases": [],
-      "cad_price": 59.49,
-      "us_price": 41.75,
-      "k": 1.424373,
+      "cad_price": 60.12,
+      "us_price": 42.22,
+      "k": 1.424729,
       "k_method": "intraday",
-      "k_minutes": 385,
-      "k_band_bp": 10.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 382,
+      "k_band_bp": 9.7,
+      "price_date": "2026-12-08"
     },
     "BAM.TO": {
       "cad_symbol": "BAM.TO",
@@ -1153,13 +1153,13 @@
       "type": "cross",
       "name": "Brookfield Asset Management",
       "aliases": [],
-      "cad_price": 74.99,
-      "us_price": 52.65,
-      "k": 1.424531,
+      "cad_price": 76.71,
+      "us_price": 53.86,
+      "k": 1.425134,
       "k_method": "intraday",
-      "k_minutes": 354,
-      "k_band_bp": 9.7,
-      "price_date": "2026-12-07"
+      "k_minutes": 290,
+      "k_band_bp": 10.4,
+      "price_date": "2026-12-08"
     }
   }
 }
