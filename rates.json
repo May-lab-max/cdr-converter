@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T00:59 UTC",
-  "usdcad_spot": 1.42491,
+  "generated_at": "2026-12-09T04:44 UTC",
+  "usdcad_spot": 1.42417,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -716,7 +716,7 @@
         "SPCX.NE"
       ],
       "cad_price": 22.42,
-      "us_price": 135.125,
+      "us_price": 135.13,
       "k": 0.165921,
       "k_method": "intraday",
       "k_minutes": 329,
