@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-11T10:10 UTC",
-  "usdcad_spot": 1.4332,
+  "generated_at": "2026-12-11T10:54 UTC",
+  "usdcad_spot": 1.43405,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -478,7 +478,7 @@ window.__RATES__ = {
         "META.NE"
       ],
       "cad_price": 34.24,
-      "us_price": 649.2,
+      "us_price": 649.34,
       "k": 0.05272,
       "k_method": "intraday",
       "k_minutes": 223,
