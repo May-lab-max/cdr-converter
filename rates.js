@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-16T09:11 UTC",
-  "usdcad_spot": 1.4467,
+  "generated_at": "2026-12-16T09:30 UTC",
+  "usdcad_spot": 1.44638,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
