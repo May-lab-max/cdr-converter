@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T01:09 UTC",
-  "usdcad_spot": 1.4341,
+  "generated_at": "2026-12-28T23:30 UTC",
+  "usdcad_spot": 1.4351,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -26,13 +26,13 @@
       "aliases": [
         "ABBV.NE"
       ],
-      "cad_price": 39.43,
-      "us_price": 285.17,
-      "k": 0.138086,
-      "k_method": "intraday",
-      "k_minutes": 21,
-      "k_band_bp": 7.4,
-      "price_date": "2026-12-18"
+      "cad_price": 40.37,
+      "us_price": 292.62,
+      "k": 0.13796,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-24"
     },
     "ABNB.TO": {
       "cad_symbol": "ABNB.TO",
@@ -252,13 +252,13 @@
       "aliases": [
         "CVS.NE"
       ],
-      "cad_price": 18.78,
-      "us_price": 79.01,
-      "k": 0.237619,
-      "k_method": "intraday",
-      "k_minutes": 22,
-      "k_band_bp": 8.0,
-      "price_date": "2026-12-18"
+      "cad_price": 19.04,
+      "us_price": 80.43,
+      "k": 0.236728,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-24"
     },
     "DIS.TO": {
       "cad_symbol": "DIS.TO",
@@ -349,13 +349,13 @@
       "aliases": [
         "HON.NE"
       ],
-      "cad_price": 12.74,
-      "us_price": 227.5,
-      "k": 0.056007,
-      "k_method": "intraday",
-      "k_minutes": 30,
-      "k_band_bp": 7.6,
-      "price_date": "2026-12-18"
+      "cad_price": 13.12,
+      "us_price": 234.48,
+      "k": 0.055954,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-24"
     },
     "IBM.TO": {
       "cad_symbol": "IBM.TO",
@@ -603,13 +603,13 @@
       "aliases": [
         "PEP.NE"
       ],
-      "cad_price": 20.51,
-      "us_price": 139.37,
-      "k": 0.146978,
-      "k_method": "intraday",
-      "k_minutes": 40,
-      "k_band_bp": 8.1,
-      "price_date": "2026-12-18"
+      "cad_price": 20.87,
+      "us_price": 141.93,
+      "k": 0.147044,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-24"
     },
     "PFE.TO": {
       "cad_symbol": "PFE.TO",
@@ -747,13 +747,13 @@
       "aliases": [
         "TXN.NE"
       ],
-      "cad_price": 31.0,
-      "us_price": 299.9,
-      "k": 0.103276,
-      "k_method": "intraday",
-      "k_minutes": 30,
-      "k_band_bp": 4.7,
-      "price_date": "2026-12-18"
+      "cad_price": 30.33,
+      "us_price": 293.69,
+      "k": 0.103272,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-24"
     },
     "UBER.TO": {
       "cad_symbol": "UBER.TO",
@@ -795,13 +795,13 @@
       "aliases": [
         "UPS.NE"
       ],
-      "cad_price": 13.65,
-      "us_price": 109.9,
-      "k": 0.124229,
-      "k_method": "intraday",
-      "k_minutes": 20,
-      "k_band_bp": 6.5,
-      "price_date": "2026-12-18"
+      "cad_price": 14.3,
+      "us_price": 115.13,
+      "k": 0.124207,
+      "k_method": "close",
+      "k_minutes": null,
+      "k_band_bp": null,
+      "price_date": "2026-12-24"
     },
     "V.NE": {
       "cad_symbol": "V.NE",
@@ -873,10 +873,10 @@
       "aliases": [],
       "cad_price": 257.88,
       "us_price": 179.99,
-      "k": 1.434061,
+      "k": 1.434019,
       "k_method": "intraday",
       "k_minutes": 194,
-      "k_band_bp": 10.3,
+      "k_band_bp": 10.2,
       "price_date": "2026-12-24"
     },
     "TD.TO": {
