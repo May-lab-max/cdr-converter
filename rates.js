@@ -1,6 +1,6 @@
 window.__RATES__ = {
-  "generated_at": "2026-12-28T23:58 UTC",
-  "usdcad_spot": 1.4347,
+  "generated_at": "2026-12-29T02:55 UTC",
+  "usdcad_spot": 1.43591,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -960,7 +960,7 @@ window.__RATES__ = {
       "k": 1.433827,
       "k_method": "intraday",
       "k_minutes": 191,
-      "k_band_bp": 9.6,
+      "k_band_bp": 9.5,
       "price_date": "2026-12-24"
     },
     "TRP.TO": {
@@ -1088,7 +1088,7 @@ window.__RATES__ = {
       "k": 1.433723,
       "k_method": "intraday",
       "k_minutes": 181,
-      "k_band_bp": 10.2,
+      "k_band_bp": 10.5,
       "price_date": "2026-12-24"
     },
     "AEM.TO": {
@@ -1127,7 +1127,7 @@ window.__RATES__ = {
       "aliases": [],
       "cad_price": 115.23,
       "us_price": 80.37,
-      "k": 1.433866,
+      "k": 1.433857,
       "k_method": "intraday",
       "k_minutes": 140,
       "k_band_bp": 9.7,
