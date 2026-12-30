@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T01:18 UTC",
-  "usdcad_spot": 1.44084,
+  "generated_at": "2026-12-30T01:52 UTC",
+  "usdcad_spot": 1.44109,
   "pairs": {
     "AAPL.TO": {
       "cad_symbol": "AAPL.TO",
@@ -11,7 +11,7 @@
         "AAPL.NE"
       ],
       "cad_price": 48.0,
-      "us_price": 343.38,
+      "us_price": 343.41,
       "k": 0.13973,
       "k_method": "intraday",
       "k_minutes": 87,
@@ -900,8 +900,8 @@
       "name": "Royal Bank of Canada",
       "aliases": [],
       "cad_price": 264.31,
-      "us_price": 183.34,
-      "k": 1.43994,
+      "us_price": 183.33,
+      "k": 1.439938,
       "k_method": "intraday",
       "k_minutes": 278,
       "k_band_bp": 10.5,
@@ -974,7 +974,7 @@
       "k": 1.439907,
       "k_method": "intraday",
       "k_minutes": 375,
-      "k_band_bp": 9.8,
+      "k_band_bp": 9.6,
       "price_date": "2026-12-29"
     },
     "SU.TO": {
@@ -1016,7 +1016,7 @@
       "k": 1.439925,
       "k_method": "intraday",
       "k_minutes": 377,
-      "k_band_bp": 10.0,
+      "k_band_bp": 9.9,
       "price_date": "2026-12-29"
     },
     "MFC.TO": {
@@ -1027,7 +1027,7 @@
       "aliases": [],
       "cad_price": 59.15,
       "us_price": 41.065,
-      "k": 1.439922,
+      "k": 1.439902,
       "k_method": "intraday",
       "k_minutes": 347,
       "k_band_bp": 9.6,
@@ -1058,7 +1058,7 @@
       "k": 1.439858,
       "k_method": "intraday",
       "k_minutes": 363,
-      "k_band_bp": 9.6,
+      "k_band_bp": 9.7,
       "price_date": "2026-12-29"
     },
     "CNR.TO": {
