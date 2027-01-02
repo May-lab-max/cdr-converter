@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:29 UTC",
+  "generated_at": "2027-01-02T01:59 UTC",
   "usdcad_spot": 1.4464,
   "pairs": {
     "AAPL.TO": {
@@ -1012,7 +1012,7 @@
       "name": "Cenovus",
       "aliases": [],
       "cad_price": 38.6,
-      "us_price": 26.67,
+      "us_price": 26.68,
       "k": 1.444924,
       "k_method": "intraday",
       "k_minutes": 379,
